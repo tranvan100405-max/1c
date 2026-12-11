@@ -1,0 +1,617 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Document uuid="beeddc4f-dab1-55e8-87b2-c48c24d78153">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.DonDatTour" category="Object">
+				<xr:TypeId>c617f3e9-e92f-5f9b-8b6c-caddf75b78c7</xr:TypeId>
+				<xr:ValueId>38452d8b-6c55-5b16-867f-41c2f8aeb546</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.DonDatTour" category="Ref">
+				<xr:TypeId>20c90f29-88d8-5651-a600-92dd842cd991</xr:TypeId>
+				<xr:ValueId>ff6af20f-c0c1-5910-a2dd-e23191f86f5d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.DonDatTour" category="Selection">
+				<xr:TypeId>d17a8b6e-7533-588e-a066-0991aeb0bda6</xr:TypeId>
+				<xr:ValueId>fc54bd35-1510-583b-8fef-c28ee5e91bb6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.DonDatTour" category="List">
+				<xr:TypeId>b30ea543-72d0-5102-ad99-7d1f16bdcb39</xr:TypeId>
+				<xr:ValueId>16687346-2890-58b5-980f-260b1f2c4167</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.DonDatTour" category="Manager">
+				<xr:TypeId>958d96be-b6f3-5041-9af1-c6a2a6f86882</xr:TypeId>
+				<xr:ValueId>f720dacd-a986-5dc4-bc4a-6247d0ecaf74</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>DonDatTour</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đơn đặt tour</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<NumberType>String</NumberType>
+			<NumberLength>11</NumberLength>
+			<NumberAllowedLength>Variable</NumberAllowedLength>
+			<NumberPeriodicity>Year</NumberPeriodicity>
+			<CheckUnique>true</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<Posting>Allow</Posting>
+			<RealTimePosting>Allow</RealTimePosting>
+			<RegisterRecordsDeletion>AutoDeleteOnUnpost</RegisterRecordsDeletion>
+			<RegisterRecordsWritingOnPost>WriteModified</RegisterRecordsWritingOnPost>
+			<SequenceFilling>AutoFill</SequenceFilling>
+			<DefaultObjectForm>Document.DonDatTour.Form.DocumentForm</DefaultObjectForm>
+			<RegisterRecords>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.QuyCho</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.CongNoKhach</xr:Item>
+			</RegisterRecords>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="ed2e8a73-8e73-5bdb-99de-1d854fed90cd">
+				<Properties>
+					<Name>Dot</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đợt khởi hành</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:DocumentRef.MoDotKhoiHanh</v8:Type>
+			</Type>
+					<FillChecking>ShowError</FillChecking>
+					<Indexing>Index</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0582e35c-315f-5bcf-8cc1-014f041af907">
+				<Properties>
+					<Name>KhachHang</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Khách hàng</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.KhachHang</v8:Type>
+			</Type>
+					<FillChecking>ShowError</FillChecking>
+					<Indexing>Index</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="1b7fc436-3f84-5d87-aea4-1e81a0d2628d">
+				<Properties>
+					<Name>Sales</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Sales</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.NguoiDung</v8:Type>
+			</Type>
+					<FillChecking>ShowError</FillChecking>
+					<Indexing>Index</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="82f3a7f7-d026-5d1e-aa5c-d8063982ed0b">
+				<Properties>
+					<Name>SoKhach</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Số khách</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>4</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>ShowError</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="7fc9e812-7fb9-5b35-91fa-2e780de8c3b3">
+				<Properties>
+					<Name>GiaChot</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giá chốt</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>ShowError</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0bd13cb5-51fa-555c-a866-277492ff2108">
+				<Properties>
+					<Name>TongTien</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tổng tiền</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2f8a1a60-69bd-559c-87db-f3d562921ec2">
+				<Properties>
+					<Name>TrangThai</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Trạng thái</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:EnumRef.TrangThaiDon</v8:Type>
+			</Type>
+					<FillChecking>ShowError</FillChecking>
+					<Indexing>Index</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="602d6574-e1cd-5bf0-82c2-9019f0ec63ca">
+				<Properties>
+					<Name>HanCocGio</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hạn cọc (giờ)</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>3</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b8a0bc14-5d63-5ad1-a200-8d05ee65fcce">
+				<Properties>
+					<Name>HanGiu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hạn giữ chỗ</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>Index</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4571b54f-6e05-5e95-bd92-0d25a41cacad">
+				<Properties>
+					<Name>TrangThaiDuyetGia</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Trạng thái duyệt giá</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:EnumRef.TrangThaiDuyetGia</v8:Type>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="26294d83-5c10-5d8f-8f0a-8ad4ca757c59">
+				<Properties>
+					<Name>GiaDuocDuyet</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giá được duyệt</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="df5fb9a0-289f-5b69-98ee-ae677a70bc3d">
+				<Properties>
+					<Name>NguoiDuyet</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Người duyệt</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.NguoiDung</v8:Type>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="441b7056-1a1c-57ca-995e-eef854ec9168">
+				<Properties>
+					<Name>LyDoHuy</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Lý do hủy</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.LyDo</v8:Type>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b79513d4-6b65-5af9-8afe-71c6d6b762fd">
+				<Properties>
+					<Name>PhiPhat</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Phí phạt hủy</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="803e6568-af2f-5e9c-827f-ec5f3f30cdfc">
+				<Properties>
+					<Name>GhiChu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Ghi chú</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>500</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="6b500777-b478-5895-b29f-700523663549">
+				<Properties>
+					<Name>YeuCauDacBiet</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Yêu cầu đặc biệt</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>500</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="fba64ad0-581b-5388-b02e-1695c095fe7b">
+				<Properties>
+					<Name>DaBaoKhach</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đã báo khách</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4684f8e7-e6d7-5c43-ab16-72fec0539555">
+				<Properties>
+					<Name>CoHopDong</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Có hợp đồng</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3c1b5703-b2e7-5c25-89b0-9772f6043c31">
+				<Properties>
+					<Name>SoHopDong</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Số hợp đồng</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="616c6a3f-7be4-5584-ae5e-2d7b407999f5">
+				<Properties>
+					<Name>NgayKyHopDong</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Ngày ký hợp đồng</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5e0c2db5-2626-5b90-966e-058ac340cd87">
+				<Properties>
+					<Name>SoTienCocYeuCau</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Số tiền cọc yêu cầu</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="92276862-58d3-54eb-9d26-205985a062e4">
+				<Properties>
+					<Name>HanThanhToanDu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hạn thanh toán đủ</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="b289896c-2fc7-57c1-9e35-8c8f8b4b9741">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.DonDatTour.HanhKhach" category="TabularSection">
+						<xr:TypeId>2a3ed667-ed14-546e-9050-496bdb05842b</xr:TypeId>
+						<xr:ValueId>4581f7da-e22f-5876-8c21-752fc110a134</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.DonDatTour.HanhKhach" category="TabularSectionRow">
+						<xr:TypeId>ce9c0b21-7370-5f86-a61e-b0c58e641254</xr:TypeId>
+						<xr:ValueId>7da8b008-9331-51fa-8a1c-20e8b048beec</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>HanhKhach</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hành khách</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+				<ChildObjects>
+			<Attribute uuid="19e19f83-5f8f-5506-a0a9-638a0459f7af">
+				<Properties>
+					<Name>HoTen</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Họ tên</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4e1b310e-dbb4-5f6e-8bc9-cf6b25259e95">
+				<Properties>
+					<Name>GioiTinh</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giới tính</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>10</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2f428586-bb88-53b0-bab5-1219b08bd470">
+				<Properties>
+					<Name>NamSinh</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Năm sinh</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>4</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="dd75a7f5-aa36-54d5-a8b4-f0681fd10ee7">
+				<Properties>
+					<Name>SoGiayTo</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Số giấy tờ</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>30</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="aaeb043d-578a-5e5a-b4cd-7c77bf98bab4">
+				<Properties>
+					<Name>GhiChu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Ghi chú</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>200</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+						</ChildObjects>
+			</TabularSection>
+							<Form>DocumentForm</Form>
+					<Template>PhieuXacNhanDichVu</Template>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Enum uuid="3dd20fe8-7d46-5f80-9b82-5e9832bbcdb5">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.TrangThaiDichVu" category="Ref">
+				<xr:TypeId>eeac8306-e7c2-580f-8cc9-b0235ffcb390</xr:TypeId>
+				<xr:ValueId>ce2ff2cc-1d06-55db-91d9-7a063d06581b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.TrangThaiDichVu" category="Manager">
+				<xr:TypeId>f4a9d498-7853-5a25-ae2c-52314f4720aa</xr:TypeId>
+				<xr:ValueId>6fa5ee85-b9c5-5c84-af1e-ac617d831934</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.TrangThaiDichVu" category="List">
+				<xr:TypeId>4d17d4a2-64ec-568c-9505-dd3719db4a82</xr:TypeId>
+				<xr:ValueId>f00b78fa-5b74-52ca-96eb-1e170674950c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>TrangThaiDichVu</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Trạng thái dịch vụ</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="3fa0bc31-c2c1-52ca-8a8d-56b402586256">
+				<Properties>
+					<Name>ChuaDat</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Chưa đặt</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9cdf13d3-6126-5258-a621-38ce3e92bdcc">
+				<Properties>
+					<Name>DaDat</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đã đặt</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="fd2f99da-1db6-5a35-beba-65685bd3b628">
+				<Properties>
+					<Name>DaXacNhan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đã xác nhận</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

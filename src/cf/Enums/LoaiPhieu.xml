@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Enum uuid="92ffc46f-fc74-555d-9292-26e44dfc1956">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.LoaiPhieu" category="Ref">
+				<xr:TypeId>10af300f-f321-5464-8f64-d66f1b04b7a3</xr:TypeId>
+				<xr:ValueId>1c463bc7-c8f6-5e2d-bbb4-5023a1cae599</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.LoaiPhieu" category="Manager">
+				<xr:TypeId>f7331b48-9283-5395-a0fb-cd3b1e0c08ec</xr:TypeId>
+				<xr:ValueId>0116fddf-5844-51b3-bc8b-6e2d01e6b035</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.LoaiPhieu" category="List">
+				<xr:TypeId>5f6efaf3-0667-5588-9994-c2d167c1c292</xr:TypeId>
+				<xr:ValueId>33013277-54f5-52d9-8139-e64f88ccee60</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>LoaiPhieu</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Loại phiếu thu chi</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="450a88d6-fecb-51d7-a0b3-59de53896b7f">
+				<Properties>
+					<Name>Coc</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Cọc</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8f8b5155-1b80-5799-89a6-e0ab3ca1098f">
+				<Properties>
+					<Name>ThanhToan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Thanh toán</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7a327163-61a5-5c87-b6b8-301425e306f0">
+				<Properties>
+					<Name>Hoan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hoàn tiền</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

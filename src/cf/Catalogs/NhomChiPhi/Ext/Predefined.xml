@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="0a5e4522-f647-57b5-8a85-9f7d04f1f1e7">
+		<Name>Xe</Name>
+		<Code>000000001</Code>
+		<Description>Xe vận chuyển</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="8fa778d4-59ac-5f9e-baec-5334f11a34f4">
+		<Name>KhachSan</Name>
+		<Code>000000002</Code>
+		<Description>Khách sạn</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="033b9809-f86f-56d2-a2f5-ca7b6580b02f">
+		<Name>HDV</Name>
+		<Code>000000003</Code>
+		<Description>Hướng dẫn viên</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="c6c36f07-b64e-5a3f-b880-e213fd58ff53">
+		<Name>VeThamQuan</Name>
+		<Code>000000004</Code>
+		<Description>Vé tham quan</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="09780b39-135b-57a6-bec6-d37db0af3fe4">
+		<Name>Khac</Name>
+		<Code>000000005</Code>
+		<Description>Chi phí khác</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

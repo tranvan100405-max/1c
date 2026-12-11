@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Enum uuid="b819b82f-22c9-55b4-bce3-aed6dc6d6902">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.LoaiThongBao" category="Ref">
+				<xr:TypeId>dc5d090f-8e9d-5787-b53b-3a939a53983c</xr:TypeId>
+				<xr:ValueId>c2f44356-b3a2-5899-bbfe-e7d5d557e708</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.LoaiThongBao" category="Manager">
+				<xr:TypeId>2958cf9d-4238-53b8-ba34-d97e755e6dd4</xr:TypeId>
+				<xr:ValueId>966f1a6c-d43a-50ae-ad70-926af4f71a2a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.LoaiThongBao" category="List">
+				<xr:TypeId>d65f545c-d219-5b37-bc6c-e3e63a3c72a6</xr:TypeId>
+				<xr:ValueId>77f05bef-51cb-51f0-8141-d276334e3b1e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>LoaiThongBao</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Loại thông báo</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="4aca6592-4de7-5bd9-84f9-acbe7f81b437">
+				<Properties>
+					<Name>HetHanCoc</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hết hạn cọc</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="aca47c9c-eb17-5cd7-9e1d-603fbc729957">
+				<Properties>
+					<Name>YeuCauDuyetGia</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Yêu cầu duyệt giá</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1d1a8d23-e68a-5830-9b80-b8fbf62350af">
+				<Properties>
+					<Name>KetQuaDuyetGia</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Kết quả duyệt giá</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a28171cf-33ec-50ec-9fac-0f20c3567640">
+				<Properties>
+					<Name>CoChoTrong</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Có chỗ trống</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="48597b8b-352c-5c1d-8274-bdf47ef9ab3c">
+				<Properties>
+					<Name>YeuCauHuy</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Yêu cầu hủy đơn</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a50e073e-db63-5944-ba7a-60586b7c34ab">
+				<Properties>
+					<Name>YeuCauGanDoiTac</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Yêu cầu gắn đối tác</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="50ba95bb-a4d2-5306-b3e5-179ef691f24c">
+				<Properties>
+					<Name>YeuCauDuyetTour</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Yêu cầu duyệt tour</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="91ad7c0e-3af6-5bc9-8582-4eb21c7a099d">
+				<Properties>
+					<Name>KetQuaDuyetTour</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Kết quả duyệt tour</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="cc88e994-67ed-5d17-80c1-e77b28ac30ea">
+				<Properties>
+					<Name>SapDenHanThanhToan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Sắp đến hạn thanh toán</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="500fef72-c837-5fda-848b-0b6745274b82">
+				<Properties>
+					<Name>QuaHanThanhToan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Quá hạn thanh toán</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Catalog uuid="b3cb75c6-c5d4-53a8-b0ff-fbedce9e8a34">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.LyDo" category="Object">
+				<xr:TypeId>126c5f71-cea0-59b4-85d2-d1a147f42b8c</xr:TypeId>
+				<xr:ValueId>5845e75d-23ac-5ca6-a79e-5be97671cff9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.LyDo" category="Ref">
+				<xr:TypeId>be708865-81a1-5fcd-818a-75af0ee4ae48</xr:TypeId>
+				<xr:ValueId>caf0d110-bcd9-5f86-abc1-83a3f131212a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.LyDo" category="Selection">
+				<xr:TypeId>cb12a67d-ea2a-5114-a06a-a6be6334f14c</xr:TypeId>
+				<xr:ValueId>5176b5eb-6baa-5bc5-9314-1b80da463ae4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.LyDo" category="List">
+				<xr:TypeId>a6c09c0c-1c2c-5adf-abb4-489fa3a3103a</xr:TypeId>
+				<xr:ValueId>8f137b5f-ec43-58ce-a3aa-46c4c32341f1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.LyDo" category="Manager">
+				<xr:TypeId>9cf4dd22-8eb6-5b22-8f3a-32202d9d1108</xr:TypeId>
+				<xr:ValueId>a9530fc0-671d-55d8-b75f-37576f2c3425</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>LyDo</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Lý do</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Hierarchical>false</Hierarchical>
+			<Owners/>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>150</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+			<CheckUnique>false</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<DefaultPresentation>AsDescription</DefaultPresentation>
+
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="43d9ec99-fe24-5d12-b978-0b9fd8bfd949">
+				<Properties>
+					<Name>Loai</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Loại lý do</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:EnumRef.LoaiLyDo</v8:Type>
+			</Type>
+					<FillChecking>ShowError</FillChecking>
+					<Indexing>Index</Indexing>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

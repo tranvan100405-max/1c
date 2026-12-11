@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data/composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data/composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data/composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AutoCommandBar name="FormCommandBar" id="-1">
+		<ChildItems>
+			<Button name="BtnDongBo1C" id="101">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.DongBoTaiKhoan1C</CommandName>
+				<ExtendedTooltip name="BtnDongBo1CET" id="102"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<Table name="List" id="1">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<DataPath>List</DataPath>
+			<ContextMenu name="ListCM" id="2"/>
+			<AutoCommandBar name="ListCB" id="3"/>
+			<ExtendedTooltip name="ListET" id="4"/>
+			<SearchStringAddition name="ListSS" id="5"><AdditionSource><Item>List</Item><Type>SearchStringRepresentation</Type></AdditionSource><ContextMenu name="ListSSCM" id="6"/><ExtendedTooltip name="ListSSET" id="7"/></SearchStringAddition>
+			<ViewStatusAddition name="ListVS" id="8"><AdditionSource><Item>List</Item><Type>ViewStatusRepresentation</Type></AdditionSource><ContextMenu name="ListVSCM" id="9"/><ExtendedTooltip name="ListVSET" id="10"/></ViewStatusAddition>
+			<SearchControlAddition name="ListSC" id="11"><AdditionSource><Item>List</Item><Type>SearchControl</Type></AdditionSource><ContextMenu name="ListSCCM" id="12"/><ExtendedTooltip name="ListSCET" id="13"/></SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Description" id="14"><DataPath>List.Description</DataPath><ContextMenu name="DescCM" id="15"/><ExtendedTooltip name="DescET" id="16"/></LabelField>
+				<LabelField name="Code" id="17"><DataPath>List.Code</DataPath><ContextMenu name="CodeCM" id="18"/><ExtendedTooltip name="CodeET" id="19"/></LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="List" id="1">
+			<Type><v8:Type>cfg:DynamicList</v8:Type></Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>Catalog.NguoiDung</MainTable>
+			</Settings>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="DongBoTaiKhoan1C" id="1">
+			<Title><v8:item><v8:lang>vi</v8:lang><v8:content>Đồng bộ từ tài khoản 1C</v8:content></v8:item></Title>
+			<Action>DongBoTaiKhoan1C</Action>
+		</Command>
+	</Commands>
+</Form>

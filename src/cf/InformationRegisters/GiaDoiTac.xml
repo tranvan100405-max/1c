@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<InformationRegister uuid="9d3a8b1f-4a70-52f3-b8c5-fc26ca6bf8d4">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.GiaDoiTac" category="Record">
+				<xr:TypeId>94436bd3-fee2-5323-9843-84b0da8c1b9f</xr:TypeId>
+				<xr:ValueId>b63fd4f0-2171-58d4-b14d-c479eadd2a1f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.GiaDoiTac" category="Manager">
+				<xr:TypeId>e9085492-01ff-57e9-ad1a-197fb6cbeadc</xr:TypeId>
+				<xr:ValueId>40b29d06-6083-5aee-a230-44cadce40fe6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.GiaDoiTac" category="Selection">
+				<xr:TypeId>5a248713-4bb7-5d1b-be54-4f20bcd908db</xr:TypeId>
+				<xr:ValueId>4f51c73b-cad1-5522-84a2-072a742ba4a3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.GiaDoiTac" category="List">
+				<xr:TypeId>45c420c8-2a33-57aa-b660-c19456ae97e1</xr:TypeId>
+				<xr:ValueId>286437cd-67ff-5625-9804-b0ec9c3aba68</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.GiaDoiTac" category="RecordSet">
+				<xr:TypeId>ab206469-edd4-52bf-a43f-6576cb2d0410</xr:TypeId>
+				<xr:ValueId>577ab56a-daea-59c7-843b-148839bccf89</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.GiaDoiTac" category="RecordKey">
+				<xr:TypeId>26e22734-1ba6-5ff5-8667-e2c695771f40</xr:TypeId>
+				<xr:ValueId>82ecae38-3fc5-590e-b7c0-f0ef1daea6a9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.GiaDoiTac" category="RecordManager">
+				<xr:TypeId>867b5a5f-6162-5606-8b3d-2c0ab8056c8e</xr:TypeId>
+				<xr:ValueId>b443e639-bacd-59e8-b693-8b7ad0508663</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>GiaDoiTac</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giá đối tác</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+			<MainFilterOnPeriod>true</MainFilterOnPeriod>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="47d7db2f-7338-5465-9e24-f58962293835">
+				<Properties>
+					<Name>Gia</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giá hợp đồng</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="d354fcbb-1f50-5533-9840-b48db2d0975d">
+				<Properties>
+					<Name>DichVuDoiTac</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Dịch vụ đối tác</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.DichVuDoiTac</v8:Type>
+			</Type>
+					<MainFilter>true</MainFilter>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

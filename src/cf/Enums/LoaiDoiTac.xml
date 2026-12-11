@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Enum uuid="b9722cb6-bab3-5c83-8c32-b746796091a4">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.LoaiDoiTac" category="Ref">
+				<xr:TypeId>a404e65c-5c41-5235-90cd-72faa0ab3e11</xr:TypeId>
+				<xr:ValueId>2c36ab2e-fc0c-5818-8340-3794a33036d6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.LoaiDoiTac" category="Manager">
+				<xr:TypeId>9a92fb7d-88c9-5cc5-82d6-d088df876ff8</xr:TypeId>
+				<xr:ValueId>cba0dd7c-f5b8-52be-bf56-7ef844d20315</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.LoaiDoiTac" category="List">
+				<xr:TypeId>62b08bcb-e9a9-5f86-a4b5-17d043968a91</xr:TypeId>
+				<xr:ValueId>239dc494-e3f0-5be2-b8ab-d940a3056679</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>LoaiDoiTac</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Loại đối tác</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="d642d406-0bca-5761-8702-fd3d36c1831e">
+				<Properties>
+					<Name>NhaXe</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Nhà xe</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="36be1471-da92-50ef-9331-f33e6711b338">
+				<Properties>
+					<Name>KhachSan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Khách sạn</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1e3dab16-1eff-535f-a66e-50c12434c949">
+				<Properties>
+					<Name>NhaHang</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Nhà hàng</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7f5a4f8d-4d7d-59be-ba96-8aab57ca90a4">
+				<Properties>
+					<Name>VeThamQuan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Vé tham quan</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="faea1deb-e7d4-55df-96db-1070e897e1e4">
+				<Properties>
+					<Name>HuongDanVien</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hướng dẫn viên</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="5559729b-e21f-569c-9a23-3d8f5b1f4905">
+				<Properties>
+					<Name>TaiXe</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tài xế</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f034f567-f77d-51a2-af23-2dc33d306833">
+				<Properties>
+					<Name>Khac</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Khác</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

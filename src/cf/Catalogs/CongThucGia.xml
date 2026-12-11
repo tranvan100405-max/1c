@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Catalog uuid="095d7ce9-ec66-5925-bd54-a9c66fe1014d">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.CongThucGia" category="Object">
+				<xr:TypeId>681359fe-754f-5d1e-8bf0-bcc48b5d647c</xr:TypeId>
+				<xr:ValueId>326f3547-ac41-5485-b226-0bbaefe2a90b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.CongThucGia" category="Ref">
+				<xr:TypeId>687ff63e-8eba-546e-aecc-ce4774ce1237</xr:TypeId>
+				<xr:ValueId>e07dfd95-0550-5bf6-b867-d1c266cf395b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.CongThucGia" category="Selection">
+				<xr:TypeId>aee72073-fe8f-51c6-9ea4-c6e57ef86922</xr:TypeId>
+				<xr:ValueId>c20f9ac9-989b-5619-9c11-8abb67d19631</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.CongThucGia" category="List">
+				<xr:TypeId>fada33f5-daba-56b3-a98f-a7b130b536a4</xr:TypeId>
+				<xr:ValueId>b83b569b-66cc-5d3f-8921-b96ef8168a3d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.CongThucGia" category="Manager">
+				<xr:TypeId>aa88165f-6c5a-5a30-8bdc-d229cb38af06</xr:TypeId>
+				<xr:ValueId>8babd79d-3731-57a4-8d3b-893b64bf44a9</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>CongThucGia</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Công thức giá</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Hierarchical>false</Hierarchical>
+			<Owners/>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>150</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+			<CheckUnique>false</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<DefaultPresentation>AsDescription</DefaultPresentation>
+
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="26075563-2349-5805-859d-8a46a62e0d8e">
+				<Properties>
+					<Name>HeSoLoiNhuan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hệ số lợi nhuận (%)</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>6</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="918627a6-3eb7-5c17-929e-8ea5786e8eae">
+				<Properties>
+					<Name>PhanTramChiPhiChung</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Phần trăm chi phí chung (%)</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>6</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="7eeb0939-bb82-525d-b261-813902620685">
+				<Properties>
+					<Name>GhiChu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Ghi chú</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>500</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

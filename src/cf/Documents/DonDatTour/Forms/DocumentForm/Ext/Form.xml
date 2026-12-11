@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AutoCommandBar name="FormCommandBar" id="-1">
+		<ChildItems>
+			<Button name="BtnGiuCho" id="101">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.GiuCho</CommandName>
+				<ExtendedTooltip name="BtnGiuChoExtendedTooltip" id="102"/>
+			</Button>
+			<Button name="BtnGuiDuyetGia" id="103">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.GuiDuyetGia</CommandName>
+				<ExtendedTooltip name="BtnGuiDuyetGiaExtendedTooltip" id="104"/>
+			</Button>
+			<Button name="BtnDuyetGia" id="105">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.DuyetGia</CommandName>
+				<ExtendedTooltip name="BtnDuyetGiaExtendedTooltip" id="106"/>
+			</Button>
+			<Button name="BtnTuChoiDuyet" id="107">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.TuChoiDuyet</CommandName>
+				<ExtendedTooltip name="BtnTuChoiDuyetExtendedTooltip" id="108"/>
+			</Button>
+			<Button name="BtnHuyDon" id="109">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.HuyDon</CommandName>
+				<ExtendedTooltip name="BtnHuyDonExtendedTooltip" id="110"/>
+			</Button>
+			<Button name="BtnGuiYeuCauHuy" id="111">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.GuiYeuCauHuy</CommandName>
+				<ExtendedTooltip name="BtnGuiYeuCauHuyExtendedTooltip" id="112"/>
+			</Button>
+			<Button name="BtnHoanTatTay" id="113">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.HoanTatTay</CommandName>
+				<ExtendedTooltip name="BtnHoanTatTayExtendedTooltip" id="114"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">OnCreateAtServer</Event>
+		<Event name="OnReadAtServer">OnReadAtServer</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Number" id="1"><DataPath>Object.Number</DataPath><ContextMenu name="NumberContextMenu" id="2"/><ExtendedTooltip name="NumberExtendedTooltip" id="3"/></InputField>
+		<InputField name="Date" id="4"><DataPath>Object.Date</DataPath><ContextMenu name="DateContextMenu" id="5"/><ExtendedTooltip name="DateExtendedTooltip" id="6"/></InputField>
+		<InputField name="TrangThai" id="7"><DataPath>Object.TrangThai</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="TrangThaiContextMenu" id="8"/><ExtendedTooltip name="TrangThaiExtendedTooltip" id="9"/></InputField>
+		<InputField name="Dot" id="10"><DataPath>Object.Dot</DataPath><ContextMenu name="DotContextMenu" id="11"/><ExtendedTooltip name="DotExtendedTooltip" id="12"/><Events><Event name="OnChange">DotOnChange</Event></Events></InputField>
+		<InputField name="KhachHang" id="13"><DataPath>Object.KhachHang</DataPath><ContextMenu name="KhachHangContextMenu" id="14"/><ExtendedTooltip name="KhachHangExtendedTooltip" id="15"/></InputField>
+		<InputField name="Sales" id="16"><DataPath>Object.Sales</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="SalesContextMenu" id="17"/><ExtendedTooltip name="SalesExtendedTooltip" id="18"/></InputField>
+		<InputField name="SoKhach" id="19"><DataPath>Object.SoKhach</DataPath><ContextMenu name="SoKhachContextMenu" id="20"/><ExtendedTooltip name="SoKhachExtendedTooltip" id="21"/><Events><Event name="OnChange">SoKhachHoacGiaOnChange</Event></Events></InputField>
+		<InputField name="GiaChot" id="22"><DataPath>Object.GiaChot</DataPath><ContextMenu name="GiaChotContextMenu" id="23"/><ExtendedTooltip name="GiaChotExtendedTooltip" id="24"/><Events><Event name="OnChange">SoKhachHoacGiaOnChange</Event></Events></InputField>
+		<InputField name="TongTien" id="25"><DataPath>Object.TongTien</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="TongTienContextMenu" id="26"/><ExtendedTooltip name="TongTienExtendedTooltip" id="27"/></InputField>
+		<InputField name="ChoTrong" id="28"><DataPath>ChoTrong</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="ChoTrongContextMenu" id="29"/><ExtendedTooltip name="ChoTrongExtendedTooltip" id="30"/></InputField>
+		<InputField name="HoaHongTamTinh" id="31"><DataPath>HoaHongTamTinh</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="HoaHongTamTinhContextMenu" id="32"/><ExtendedTooltip name="HoaHongTamTinhExtendedTooltip" id="33"/></InputField>
+		<CheckBoxField name="LaDuoiSan" id="34"><DataPath>LaDuoiSan</DataPath><ReadOnly>true</ReadOnly><CheckBoxType>Auto</CheckBoxType><ContextMenu name="LaDuoiSanContextMenu" id="35"/><ExtendedTooltip name="LaDuoiSanExtendedTooltip" id="36"/></CheckBoxField>
+		<InputField name="HanCocGio" id="37"><DataPath>Object.HanCocGio</DataPath><ContextMenu name="HanCocGioContextMenu" id="38"/><ExtendedTooltip name="HanCocGioExtendedTooltip" id="39"/></InputField>
+		<InputField name="HanGiu" id="40"><DataPath>Object.HanGiu</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="HanGiuContextMenu" id="41"/><ExtendedTooltip name="HanGiuExtendedTooltip" id="42"/></InputField>
+		<InputField name="TrangThaiDuyetGia" id="43"><DataPath>Object.TrangThaiDuyetGia</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="TrangThaiDuyetGiaContextMenu" id="44"/><ExtendedTooltip name="TrangThaiDuyetGiaExtendedTooltip" id="45"/></InputField>
+		<InputField name="GiaDuocDuyet" id="46"><DataPath>Object.GiaDuocDuyet</DataPath><ReadOnly>true</ReadOnly><ContextMenu name="GiaDuocDuyetContextMenu" id="47"/><ExtendedTooltip name="GiaDuocDuyetExtendedTooltip" id="48"/></InputField>
+		<InputField name="LyDoHuy" id="49"><DataPath>Object.LyDoHuy</DataPath><ContextMenu name="LyDoHuyContextMenu" id="50"/><ExtendedTooltip name="LyDoHuyExtendedTooltip" id="51"/></InputField>
+		<InputField name="PhiPhat" id="52"><DataPath>Object.PhiPhat</DataPath><ContextMenu name="PhiPhatContextMenu" id="53"/><ExtendedTooltip name="PhiPhatExtendedTooltip" id="54"/></InputField>
+		<InputField name="GhiChu" id="55"><DataPath>Object.GhiChu</DataPath><ContextMenu name="GhiChuContextMenu" id="56"/><ExtendedTooltip name="GhiChuExtendedTooltip" id="57"/></InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Object" id="1">
+			<Type><v8:Type>cfg:DocumentObject.DonDatTour</v8:Type></Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ChoTrong" id="2">
+			<Title><v8:item><v8:lang>vi</v8:lang><v8:content>Chỗ trống hiện tại</v8:content></v8:item></Title>
+			<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>4</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
+		</Attribute>
+		<Attribute name="HoaHongTamTinh" id="3">
+			<Title><v8:item><v8:lang>vi</v8:lang><v8:content>Hoa hồng tạm tính</v8:content></v8:item></Title>
+			<Type><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>15</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Any</v8:AllowedSign></v8:NumberQualifiers></Type>
+		</Attribute>
+		<Attribute name="LaDuoiSan" id="4">
+			<Title><v8:item><v8:lang>vi</v8:lang><v8:content>Dưới giá sàn Sales</v8:content></v8:item></Title>
+			<Type><v8:Type>xs:boolean</v8:Type></Type>
+		</Attribute>
+		<Attribute name="CoVaiSep" id="5"><Type><v8:Type>xs:boolean</v8:Type></Type></Attribute>
+		<Attribute name="CoVaiSales" id="6"><Type><v8:Type>xs:boolean</v8:Type></Type></Attribute>
+		<Attribute name="CoVaiDieuHanh" id="7"><Type><v8:Type>xs:boolean</v8:Type></Type></Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="GiuCho" id="1"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Giữ chỗ</v8:content></v8:item></Title><Action>GiuCho</Action></Command>
+		<Command name="GuiDuyetGia" id="2"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Gửi duyệt giá</v8:content></v8:item></Title><Action>GuiDuyetGia</Action></Command>
+		<Command name="DuyetGia" id="3"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Duyệt giá</v8:content></v8:item></Title><Action>DuyetGia</Action></Command>
+		<Command name="TuChoiDuyet" id="4"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Từ chối duyệt</v8:content></v8:item></Title><Action>TuChoiDuyet</Action></Command>
+		<Command name="HuyDon" id="5"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Hủy đơn</v8:content></v8:item></Title><Action>HuyDon</Action></Command>
+		<Command name="GuiYeuCauHuy" id="6"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Gửi yêu cầu hủy</v8:content></v8:item></Title><Action>GuiYeuCauHuy</Action></Command>
+		<Command name="HoanTatTay" id="7"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Hoàn tất</v8:content></v8:item></Title><Action>HoanTatTay</Action></Command>
+	</Commands>
+</Form>

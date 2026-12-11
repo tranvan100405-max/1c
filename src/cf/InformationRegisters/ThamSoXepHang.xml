@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<InformationRegister uuid="e56d46e9-8faf-5f06-9fa5-5951e3dd5929">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ThamSoXepHang" category="Record">
+				<xr:TypeId>593d7ac8-aedc-53e6-805b-58aa1228d5dd</xr:TypeId>
+				<xr:ValueId>4f92fde7-4c47-5734-acde-7c06ed9d1f49</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ThamSoXepHang" category="Manager">
+				<xr:TypeId>29952063-ff44-5ac8-a14a-f7ac8b5a4a85</xr:TypeId>
+				<xr:ValueId>947d0894-864b-53f1-a1f3-e6e4a485f0c0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ThamSoXepHang" category="Selection">
+				<xr:TypeId>d0e1e879-6eb9-505e-b354-ac1ae2b2a2be</xr:TypeId>
+				<xr:ValueId>bc8e4dfe-a960-55d1-9b9f-e32d2c932875</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ThamSoXepHang" category="List">
+				<xr:TypeId>9d519cbc-7b0f-5f03-835c-0ae9c2cd347f</xr:TypeId>
+				<xr:ValueId>bd31ca6b-41b6-5464-a607-e3e4ea840377</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ThamSoXepHang" category="RecordSet">
+				<xr:TypeId>f8bfe592-98e8-5b5a-b7ef-f793f78e2555</xr:TypeId>
+				<xr:ValueId>90de1805-7f04-5b35-8ba6-de73e262b497</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ThamSoXepHang" category="RecordKey">
+				<xr:TypeId>da2e7e57-bcda-5631-af74-b306c3909fce</xr:TypeId>
+				<xr:ValueId>267bd47c-ccdc-5b9e-9686-b1ab317b6495</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ThamSoXepHang" category="RecordManager">
+				<xr:TypeId>562a92e4-fa55-546b-a3fb-c3a94a02efb7</xr:TypeId>
+				<xr:ValueId>b91a4ace-88d7-5342-a492-42dc8e78615d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ThamSoXepHang</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tham số xếp hạng</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+			<MainFilterOnPeriod>false</MainFilterOnPeriod>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="4aefa47e-af93-5a17-b880-7faedebd8005">
+				<Properties>
+					<Name>GiaTri</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giá trị</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>4</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="19141bdf-386b-52e7-8186-e4cbdafa9b45">
+				<Properties>
+					<Name>TenThamSo</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tên tham số</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+					<MainFilter>true</MainFilter>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

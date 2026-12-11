@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AutoCommandBar name="FormCommandBar" id="-1">
+		<ChildItems>
+			<Button name="BtnXuatSoThuChi" id="101"><Type>CommandBarButton</Type><CommandName>Form.Command.XuatSoThuChi</CommandName><ExtendedTooltip name="Btn1ET" id="102"/></Button>
+			<Button name="BtnXuatCongNo" id="103"><Type>CommandBarButton</Type><CommandName>Form.Command.XuatCongNo</CommandName><ExtendedTooltip name="Btn2ET" id="104"/></Button>
+			<Button name="BtnTaiLenKhachHang" id="105"><Type>CommandBarButton</Type><CommandName>Form.Command.TaiLenKhachHang</CommandName><ExtendedTooltip name="Btn3ET" id="106"/></Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">OnCreateAtServer</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="TuNgay" id="1"><DataPath>TuNgay</DataPath><ContextMenu name="TuNgayCM" id="2"/><ExtendedTooltip name="TuNgayET" id="3"/></InputField>
+		<InputField name="DenNgay" id="4"><DataPath>DenNgay</DataPath><ContextMenu name="DenNgayCM" id="5"/><ExtendedTooltip name="DenNgayET" id="6"/></InputField>
+		<InputField name="KetQuaTaiLen" id="7"><DataPath>KetQuaTaiLen</DataPath><ReadOnly>true</ReadOnly><MultiLine>true</MultiLine><ContextMenu name="KQCM" id="8"/><ExtendedTooltip name="KQET" id="9"/></InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Object" id="1"><Type><v8:Type>cfg:DataProcessorObject.TrungTamExcel</v8:Type></Type><MainAttribute>true</MainAttribute></Attribute>
+		<Attribute name="TuNgay" id="2"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Từ ngày</v8:content></v8:item></Title><Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type></Attribute>
+		<Attribute name="DenNgay" id="3"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Đến ngày</v8:content></v8:item></Title><Type><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>Date</v8:DateFractions></v8:DateQualifiers></Type></Attribute>
+		<Attribute name="KetQuaTaiLen" id="4"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Kết quả xử lý</v8:content></v8:item></Title><Type><v8:Type>xs:string</v8:Type><v8:StringQualifiers><v8:Length>0</v8:Length><v8:AllowedLength>Variable</v8:AllowedLength></v8:StringQualifiers></Type></Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="XuatSoThuChi" id="1"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Xuất Sổ thu chi (.xlsx)</v8:content></v8:item></Title><Action>XuatSoThuChi</Action></Command>
+		<Command name="XuatCongNo" id="2"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Xuất Công nợ khách (.xlsx)</v8:content></v8:item></Title><Action>XuatCongNo</Action></Command>
+		<Command name="TaiLenKhachHang" id="3"><Title><v8:item><v8:lang>vi</v8:lang><v8:content>Tải lên Khách hàng (.xlsx)</v8:content></v8:item></Title><Action>TaiLenKhachHang</Action></Command>
+	</Commands>
+</Form>

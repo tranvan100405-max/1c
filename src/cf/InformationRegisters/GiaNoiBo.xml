@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<InformationRegister uuid="c2fb3e6d-df06-5238-9dad-19094b4e8529">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.GiaNoiBo" category="Record">
+				<xr:TypeId>3a0bff41-aeb4-5a1d-9261-739f4a3867a3</xr:TypeId>
+				<xr:ValueId>3a6be27c-5ecf-5659-bb5f-cbafb03c79a3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.GiaNoiBo" category="Manager">
+				<xr:TypeId>14b1d4d6-f8b8-5445-998a-77b16622746f</xr:TypeId>
+				<xr:ValueId>0592bed1-389b-5b06-82e1-e045aa508b77</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.GiaNoiBo" category="Selection">
+				<xr:TypeId>66f26527-c20e-572a-8719-24d77d1fa412</xr:TypeId>
+				<xr:ValueId>56dabff9-f335-5528-9de3-90a5675269a0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.GiaNoiBo" category="List">
+				<xr:TypeId>54c9a15f-c2bb-5bec-87be-3db7a307be74</xr:TypeId>
+				<xr:ValueId>f433b094-bccd-5f1d-b667-401f00c1f6a4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.GiaNoiBo" category="RecordSet">
+				<xr:TypeId>9677fbb2-db67-501f-86a2-bb4135bdf074</xr:TypeId>
+				<xr:ValueId>d9516f53-e59c-5eb0-aba0-1d4cdca40f15</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.GiaNoiBo" category="RecordKey">
+				<xr:TypeId>6178c7ff-2d04-5f8e-ae51-4362fd1dc15d</xr:TypeId>
+				<xr:ValueId>d85a3459-4239-5c9c-8d6e-1a0905629f2e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.GiaNoiBo" category="RecordManager">
+				<xr:TypeId>c4bbe48f-6dea-514a-a8a9-7a8ca8f75814</xr:TypeId>
+				<xr:ValueId>3d7319a1-dc05-55fc-ba79-8bea5186ee30</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>GiaNoiBo</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giá nội bộ</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+			<MainFilterOnPeriod>true</MainFilterOnPeriod>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="c9046b69-251d-5a52-a540-5efb8d1ba30e">
+				<Properties>
+					<Name>GiaVon</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giá vốn</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="2eee9f68-07a1-5dd4-80c6-a31b944e7f52">
+				<Properties>
+					<Name>GiaDay</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Giá đáy</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="b0f598b6-317e-5ff8-82d0-b17e2414b484">
+				<Properties>
+					<Name>TourMau</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tour mẫu</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.TourMau</v8:Type>
+			</Type>
+					<MainFilter>true</MainFilter>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<InformationRegister uuid="6dc05dad-cb1e-59a7-8346-8b49d5136a56">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.DiemDeXuat" category="Record">
+				<xr:TypeId>457a938b-c858-5d50-8058-8ab458de8080</xr:TypeId>
+				<xr:ValueId>858892f9-6f1e-563c-9690-eb381c2ad893</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.DiemDeXuat" category="Manager">
+				<xr:TypeId>e95f291e-beb2-5ba1-a7c9-b65c78ddad1a</xr:TypeId>
+				<xr:ValueId>eaf96ea8-e5f0-5d1d-8c88-03fece8964a3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.DiemDeXuat" category="Selection">
+				<xr:TypeId>d11cc036-0774-512d-a4ec-3d6291023d93</xr:TypeId>
+				<xr:ValueId>7d3de768-649d-5438-aa9f-40ae40baa039</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.DiemDeXuat" category="List">
+				<xr:TypeId>cb75764a-95d3-591c-b80f-87e96613f7fc</xr:TypeId>
+				<xr:ValueId>32caf858-408f-5f35-9a92-2b8583c2b7d1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.DiemDeXuat" category="RecordSet">
+				<xr:TypeId>87c13aa4-ea33-5070-82a6-8ff2384af33f</xr:TypeId>
+				<xr:ValueId>09bd0b0a-069f-5d8b-852e-0153968932dd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.DiemDeXuat" category="RecordKey">
+				<xr:TypeId>77a8b78b-e312-57a0-84eb-d515942a553b</xr:TypeId>
+				<xr:ValueId>ad297b7c-e8cb-5c09-ba10-f73736f63564</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.DiemDeXuat" category="RecordManager">
+				<xr:TypeId>ba71ffd6-1f4f-57a9-97d5-fdd2bf027056</xr:TypeId>
+				<xr:ValueId>4a33b4dc-5320-5ae7-a540-05b9a6878ffe</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>DiemDeXuat</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Điểm đề xuất</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+			<MainFilterOnPeriod>true</MainFilterOnPeriod>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="24caacf0-c330-51c4-873e-27107f89daed">
+				<Properties>
+					<Name>Diem</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Điểm</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>6</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="5c87bb36-aa88-53b2-94f1-c49858cf6b81">
+				<Properties>
+					<Name>Nguon</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Nguồn điểm</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:EnumRef.NguonDiem</v8:Type>
+			</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="ef72a8e6-5f76-53f0-aff5-e280f9fe40b2">
+				<Properties>
+					<Name>ChiTiet</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Chi tiết</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>500</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="8e53a94f-94e3-511a-8535-17e0b982099f">
+				<Properties>
+					<Name>TourMau</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tour mẫu</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.TourMau</v8:Type>
+			</Type>
+					<MainFilter>true</MainFilter>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

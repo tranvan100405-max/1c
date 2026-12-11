@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<InformationRegister uuid="8d339c8a-c65c-5916-b6de-16bcf63f03ef">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.CauHinhUuTien" category="Record">
+				<xr:TypeId>87f06cfb-96c0-5160-8ea0-3649d511f528</xr:TypeId>
+				<xr:ValueId>f10df19b-66ae-5054-af40-ce734db6a60c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.CauHinhUuTien" category="Manager">
+				<xr:TypeId>fbd634f1-18ef-5920-8447-7bf2a6184df2</xr:TypeId>
+				<xr:ValueId>86820fcb-472f-5fb3-be44-54bf45663a60</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.CauHinhUuTien" category="Selection">
+				<xr:TypeId>57ce3cf1-c344-5e4b-9d89-7e8e2ec25696</xr:TypeId>
+				<xr:ValueId>ffaaae65-ebfa-5c91-b806-14906afd4a2d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.CauHinhUuTien" category="List">
+				<xr:TypeId>5b5a56ed-af14-5e99-a890-d8274c29f255</xr:TypeId>
+				<xr:ValueId>b8dfe6e7-057c-517a-b437-98146c2a1ca8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.CauHinhUuTien" category="RecordSet">
+				<xr:TypeId>a1773a5c-04ed-58b7-9d00-355309e90667</xr:TypeId>
+				<xr:ValueId>cd82705b-dfad-5e79-acb8-a61ae4aee83f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.CauHinhUuTien" category="RecordKey">
+				<xr:TypeId>c35ffbe4-c1da-5ae5-96ac-5a1050c8f01d</xr:TypeId>
+				<xr:ValueId>b10ed712-a64d-5be0-bf39-23dd591be971</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.CauHinhUuTien" category="RecordManager">
+				<xr:TypeId>c5b9decc-500c-56da-b2b6-1a60d29ed3d4</xr:TypeId>
+				<xr:ValueId>0602d622-9327-5075-a7c1-a54a3ad55bd9</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>CauHinhUuTien</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Cấu hình ưu tiên</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+			<MainFilterOnPeriod>false</MainFilterOnPeriod>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="56316e11-9553-5009-afdd-78defb551d43">
+				<Properties>
+					<Name>TrongSo</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Trọng số</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>3</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="3b0dc892-7fc1-5970-b21c-7909fcb4f07a">
+				<Properties>
+					<Name>Ghim</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Ghim</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="e831f818-210c-50d8-9b92-2ef31d1f70b9">
+				<Properties>
+					<Name>Khoa</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Khóa</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="a1719e09-4b31-5807-a4ee-ed86fd3e3a5a">
+				<Properties>
+					<Name>TourMau</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tour mẫu</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.TourMau</v8:Type>
+			</Type>
+					<MainFilter>true</MainFilter>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

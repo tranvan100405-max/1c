@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Enum uuid="55d1a55d-8618-50f6-94c7-6ed18fd8c139">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.CoSoTinhPhat" category="Ref">
+				<xr:TypeId>4cb095a7-af14-5454-b9e4-bda4bd56cd6f</xr:TypeId>
+				<xr:ValueId>c621ed00-4fbe-5400-ae9c-0b8724eb6509</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.CoSoTinhPhat" category="Manager">
+				<xr:TypeId>2f9928a0-d99c-5b6e-aca9-1e9aa5541e1c</xr:TypeId>
+				<xr:ValueId>10b2960d-c1f9-5e3a-97c2-ef628559dfa0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.CoSoTinhPhat" category="List">
+				<xr:TypeId>99d24698-3351-50ea-953a-8cd309d53e32</xr:TypeId>
+				<xr:ValueId>d94c252e-8089-5d3a-9164-f6eca0442b52</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>CoSoTinhPhat</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Cơ sở tính phạt</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="4e36a517-858b-5a6f-a1c9-fa825c3a30d0">
+				<Properties>
+					<Name>TongTien</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tổng tiền</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="d091a6e0-4a1c-5405-9a06-638e51411890">
+				<Properties>
+					<Name>DaThu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đã thu</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

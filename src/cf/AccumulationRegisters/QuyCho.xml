@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AccumulationRegister uuid="8c59d22b-71d9-56e6-b047-c4b770817cb7">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.QuyCho" category="Record">
+				<xr:TypeId>6f6e0528-d344-58af-b183-c054f4d58c3c</xr:TypeId>
+				<xr:ValueId>1d16895f-bedc-51f0-b38b-d05a3df098ce</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.QuyCho" category="Manager">
+				<xr:TypeId>101ccbff-956c-57e8-831b-5feee253f63b</xr:TypeId>
+				<xr:ValueId>9b019eb1-9cf0-5fa0-9596-ad58e199cb08</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.QuyCho" category="Selection">
+				<xr:TypeId>7aada0ee-ba9a-5a94-acf1-da9ee0493eda</xr:TypeId>
+				<xr:ValueId>7e740f04-87e4-57b3-9baa-6305c18dcfdc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.QuyCho" category="List">
+				<xr:TypeId>4c1a0b72-eb2b-5240-9b4a-2acebfc71573</xr:TypeId>
+				<xr:ValueId>896b8e6a-93ec-50b8-a0b8-f8bd5f703986</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.QuyCho" category="RecordSet">
+				<xr:TypeId>5c93e465-4da9-5e61-93fc-d85a70c3974c</xr:TypeId>
+				<xr:ValueId>c4a169dd-2cb4-515f-a0c4-deb71e9859c4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.QuyCho" category="RecordKey">
+				<xr:TypeId>8694fb00-f39a-597e-a0e1-e6f95e0d65b8</xr:TypeId>
+				<xr:ValueId>944492a2-4e29-53a7-b6c0-a3314072c3f8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>QuyCho</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Quỹ chỗ</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<RegisterType>Balance</RegisterType>
+			<EnableTotalsSplitting>true</EnableTotalsSplitting>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="4372fc11-8903-5b81-91ed-553afd1d15fc">
+				<Properties>
+					<Name>SoCho</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Số chỗ</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>4</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="7f959cce-ef0f-540c-8982-862ef3a12c4e">
+				<Properties>
+					<Name>Dot</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đợt khởi hành</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:DocumentRef.MoDotKhoiHanh</v8:Type>
+			</Type>
+					<UseInTotals>true</UseInTotals>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="d37baec0-bfe2-5419-b0f2-554152578b9c">
+				<Properties>
+					<Name>TrangThaiCho</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Trạng thái chỗ</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:EnumRef.TrangThaiCho</v8:Type>
+			</Type>
+					<UseInTotals>true</UseInTotals>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

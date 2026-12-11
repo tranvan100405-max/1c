@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Enum uuid="a2bd81b0-16cb-5f8a-bf7f-8cecba15f47e">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.HinhThuc" category="Ref">
+				<xr:TypeId>208c4cdc-950f-5862-8e9e-3e0cb02a65b8</xr:TypeId>
+				<xr:ValueId>6a4bb4aa-2fdc-559e-b61f-b15cd2c5dfc5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.HinhThuc" category="Manager">
+				<xr:TypeId>90ff9afa-6497-58f6-9b18-154e049f8556</xr:TypeId>
+				<xr:ValueId>166a1166-927f-5a10-a5c2-7b7f58d2a07e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.HinhThuc" category="List">
+				<xr:TypeId>acfd8b2b-5c93-5fd7-b677-b9ab54c44613</xr:TypeId>
+				<xr:ValueId>450ff9bb-bb4d-5c03-95f4-109bc0b1352c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>HinhThuc</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hình thức thanh toán</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="9b555d40-b4da-5c70-8cdb-9f9e63e093bb">
+				<Properties>
+					<Name>TienMat</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Tiền mặt</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b2020988-815a-5e22-9934-ed1e35d4acc0">
+				<Properties>
+					<Name>ChuyenKhoan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Chuyển khoản</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

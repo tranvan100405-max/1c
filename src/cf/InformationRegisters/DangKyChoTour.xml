@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<InformationRegister uuid="643fa221-1495-5f7a-aedb-849f502eab34">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.DangKyChoTour" category="Record">
+				<xr:TypeId>a110592a-50f7-570e-b0c3-d5b6584753df</xr:TypeId>
+				<xr:ValueId>245b2954-290e-592e-a174-a10305f901f5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.DangKyChoTour" category="Manager">
+				<xr:TypeId>a7a11bf9-2590-59c7-8f8d-6cf9ce12cbf8</xr:TypeId>
+				<xr:ValueId>932523b5-492d-52ef-926e-156c7bfec8d8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.DangKyChoTour" category="Selection">
+				<xr:TypeId>cba9fa9d-85c1-51b1-aa13-47662c345a50</xr:TypeId>
+				<xr:ValueId>d8502622-a950-53f2-9b99-77df8e12c6c4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.DangKyChoTour" category="List">
+				<xr:TypeId>4e41f720-5249-5926-aecd-dcc5d92b49f5</xr:TypeId>
+				<xr:ValueId>c3e6ee79-2f09-55f8-acf7-67c5ebfbf0e8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.DangKyChoTour" category="RecordSet">
+				<xr:TypeId>52b9c723-90d2-59c2-975a-892fc7e1393a</xr:TypeId>
+				<xr:ValueId>cac761f2-def9-50bc-9152-d54a093b0463</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.DangKyChoTour" category="RecordKey">
+				<xr:TypeId>2a6061b7-5de6-54f7-93ac-a9b9600e7ff5</xr:TypeId>
+				<xr:ValueId>2d234aa0-7f39-50b0-a31f-cf2f3a072ac6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.DangKyChoTour" category="RecordManager">
+				<xr:TypeId>e41727eb-fdde-530e-83e5-025c93f208a6</xr:TypeId>
+				<xr:ValueId>d53f9352-9249-502c-b2d9-ba0b7ca89d63</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>DangKyChoTour</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đăng ký chờ tour</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+			<MainFilterOnPeriod>false</MainFilterOnPeriod>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="800d4326-db35-59a2-8a13-20f978240333">
+				<Properties>
+					<Name>NgayDangKy</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Ngày đăng ký</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="615a84e7-20a8-5c17-820e-2fcf9e6cd9a9">
+				<Properties>
+					<Name>NguoiDung</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Người dùng</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.NguoiDung</v8:Type>
+			</Type>
+					<MainFilter>true</MainFilter>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="77986fe1-1829-5848-8d10-52cff199a894">
+				<Properties>
+					<Name>Dot</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đợt khởi hành</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:DocumentRef.MoDotKhoiHanh</v8:Type>
+			</Type>
+					<MainFilter>true</MainFilter>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AccumulationRegister uuid="7729c551-e97f-5c05-827e-a39a8f473d4c">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.CongNoKhach" category="Record">
+				<xr:TypeId>a1136dd2-43c9-5c78-b8ce-c9758b258a5c</xr:TypeId>
+				<xr:ValueId>7dda4cfe-620a-57dc-bc3c-0cf18340d80d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.CongNoKhach" category="Manager">
+				<xr:TypeId>70c75cbc-77cd-5177-8885-b19224fae02d</xr:TypeId>
+				<xr:ValueId>47290081-df8d-5dd1-b608-4bbe8fe6f633</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.CongNoKhach" category="Selection">
+				<xr:TypeId>f05c78e3-2e17-5795-9710-6d921c9ddbbf</xr:TypeId>
+				<xr:ValueId>d7362c3d-4531-52d9-a4ab-99805dbd12db</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.CongNoKhach" category="List">
+				<xr:TypeId>3c844450-a453-5b6d-9388-992921eb96b8</xr:TypeId>
+				<xr:ValueId>73a8ba47-ba23-5668-bcf8-d886a4fc2e41</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.CongNoKhach" category="RecordSet">
+				<xr:TypeId>82e8829a-2009-54f5-91ee-b074c3ad3f0b</xr:TypeId>
+				<xr:ValueId>513b39eb-8746-5a2b-92cd-74f7c6816b79</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.CongNoKhach" category="RecordKey">
+				<xr:TypeId>6275185a-d0a9-5c67-aad5-5e604ee110da</xr:TypeId>
+				<xr:ValueId>3b01e796-974e-5dd5-b269-83e2778cdf64</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>CongNoKhach</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Công nợ khách</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<RegisterType>Balance</RegisterType>
+			<EnableTotalsSplitting>true</EnableTotalsSplitting>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="cdca456a-e4fe-5734-8d75-2c6f306cd6bc">
+				<Properties>
+					<Name>PhaiThu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Phải thu</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="9baefaee-87bd-5e55-b992-9f5e102120d7">
+				<Properties>
+					<Name>DaThu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đã thu</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="60effaaa-9348-5b8f-96ea-2c333c0eff8f">
+				<Properties>
+					<Name>DonDat</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đơn đặt tour</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:DocumentRef.DonDatTour</v8:Type>
+			</Type>
+					<UseInTotals>true</UseInTotals>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

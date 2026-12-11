@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Catalog uuid="c9335368-b396-5603-aed7-646c8d10382c">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.ChinhSachHuy" category="Object">
+				<xr:TypeId>d79bca21-853a-558f-a00d-b70763fd2e9f</xr:TypeId>
+				<xr:ValueId>8c41c6b3-5724-5e95-9eeb-f2fe8e5c5798</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.ChinhSachHuy" category="Ref">
+				<xr:TypeId>c961eb49-fc92-5f99-8ff3-e87c38a7bc08</xr:TypeId>
+				<xr:ValueId>94e4d0ab-620c-5fa6-95fa-a54e0935347a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.ChinhSachHuy" category="Selection">
+				<xr:TypeId>f23029ae-06ae-5371-98b6-e3f1aa704788</xr:TypeId>
+				<xr:ValueId>70b932bc-5f11-5751-ac0e-059ac1eb1c27</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.ChinhSachHuy" category="List">
+				<xr:TypeId>1269231e-0039-513b-bf98-87bf869e1512</xr:TypeId>
+				<xr:ValueId>02236f32-d285-574c-8fe6-99f181ddbd30</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.ChinhSachHuy" category="Manager">
+				<xr:TypeId>8facab71-763f-5153-ae97-eec4895fc036</xr:TypeId>
+				<xr:ValueId>b392821b-ce48-5417-a8ef-720dbe3f093f</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ChinhSachHuy</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Chính sách hủy</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Hierarchical>false</Hierarchical>
+			<Owners/>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>150</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+			<CheckUnique>false</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<DefaultPresentation>AsDescription</DefaultPresentation>
+
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="40641803-c160-5c53-a531-55c91cc01784">
+				<Properties>
+					<Name>CoSoTinh</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Cơ sở tính phạt</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:EnumRef.CoSoTinhPhat</v8:Type>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="03e51ca3-b9a0-5997-9960-278271a7ff24">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.ChinhSachHuy.Moc" category="TabularSection">
+						<xr:TypeId>3b2805ca-7b4c-520c-84e4-e1fd8f8a0918</xr:TypeId>
+						<xr:ValueId>78586050-2c66-5851-bf34-d91dfec7fc16</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.ChinhSachHuy.Moc" category="TabularSectionRow">
+						<xr:TypeId>8905ba2f-a239-51ec-9851-a7dfa5dbbe76</xr:TypeId>
+						<xr:ValueId>02a2251c-49d2-5f5e-a77e-f9e6743f6a75</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>Moc</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Mốc phạt hủy</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+				<ChildObjects>
+			<Attribute uuid="22d9d045-c223-5bf8-b65e-b23a225f8a36">
+				<Properties>
+					<Name>SoNgayTu</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Số ngày từ</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>3</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="a260cc5d-0fd0-5dbf-bd58-534cd96bad2a">
+				<Properties>
+					<Name>PhanTramPhat</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Phần trăm phạt (%)</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>5</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<AccumulationRegister uuid="46158ae6-3e03-5853-82df-44d058cca8c0">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.HoaHongSales" category="Record">
+				<xr:TypeId>6d267eab-b14c-5a00-89b2-688d19879135</xr:TypeId>
+				<xr:ValueId>aa7288c1-2769-5880-b8a0-f5a8f1ee65d5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.HoaHongSales" category="Manager">
+				<xr:TypeId>e4b2246b-9ab0-597c-97a4-f87fa23a55c4</xr:TypeId>
+				<xr:ValueId>a4355b43-2194-5d89-a907-aac52d5fe861</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.HoaHongSales" category="Selection">
+				<xr:TypeId>02ccc2fe-a54f-5073-83d0-512e8aebe09c</xr:TypeId>
+				<xr:ValueId>05684e55-dc1d-5ce5-a50d-8c8cbcb84187</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.HoaHongSales" category="List">
+				<xr:TypeId>99a7a529-db0f-538a-951a-f85e95abd511</xr:TypeId>
+				<xr:ValueId>d6529195-778b-5285-baf2-fda6f250ed02</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.HoaHongSales" category="RecordSet">
+				<xr:TypeId>3d87221e-5959-5473-b263-f51a15872b60</xr:TypeId>
+				<xr:ValueId>9d745e7b-4d57-5dca-9bea-eec79e21f69a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.HoaHongSales" category="RecordKey">
+				<xr:TypeId>e597e2e3-c2bb-52d6-b9bc-bd6be670a5b1</xr:TypeId>
+				<xr:ValueId>82c92b64-4c14-5c21-b7bc-b2ff250425ca</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>HoaHongSales</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hoa hồng Sales</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<RegisterType>Turnovers</RegisterType>
+			<EnableTotalsSplitting>true</EnableTotalsSplitting>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="5be092c7-0c26-5c09-9f4b-3e4139bca1a5">
+				<Properties>
+					<Name>HoaHong</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Hoa hồng</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="12bd94a5-a7ac-5be1-80f6-09540e48a59e">
+				<Properties>
+					<Name>Sales</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Sales</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:CatalogRef.NguoiDung</v8:Type>
+			</Type>
+					<UseInTotals>true</UseInTotals>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="04dfaf10-669e-5069-b648-913a2d68d8ec">
+				<Properties>
+					<Name>Dot</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đợt khởi hành</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:DocumentRef.MoDotKhoiHanh</v8:Type>
+			</Type>
+					<UseInTotals>true</UseInTotals>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="63cffea0-6dd1-5ae9-be92-735786159613">
+				<Properties>
+					<Name>DonDat</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đơn đặt tour</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:DocumentRef.DonDatTour</v8:Type>
+			</Type>
+					<UseInTotals>true</UseInTotals>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

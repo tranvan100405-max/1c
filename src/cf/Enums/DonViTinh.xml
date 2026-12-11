@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Enum uuid="698cee2a-0e2b-57d4-b337-be5f44722e5e">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.DonViTinh" category="Ref">
+				<xr:TypeId>d031ca68-9644-5e53-b85e-7b9a9e0a6c26</xr:TypeId>
+				<xr:ValueId>b9142b95-f0eb-5787-ac27-f15fe064a395</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.DonViTinh" category="Manager">
+				<xr:TypeId>f38e668b-078a-5608-98c6-80fb78515d20</xr:TypeId>
+				<xr:ValueId>b3273a56-0c36-599d-8256-ebf5fbf9e94c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.DonViTinh" category="List">
+				<xr:TypeId>f46f0658-b505-553f-a0d6-388bd743758b</xr:TypeId>
+				<xr:ValueId>20c67703-c205-5c58-a080-2e3e465bda5c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>DonViTinh</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Đơn vị tính</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="2d57dcae-4d72-5b98-827e-db181f66fbec">
+				<Properties>
+					<Name>TheoKhach</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Theo khách</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3f9f6ea6-9758-5141-9839-445ac582a670">
+				<Properties>
+					<Name>TheoDoan</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Theo đoàn</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

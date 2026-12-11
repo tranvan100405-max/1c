@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Catalog uuid="16b57f12-e718-5d24-be57-865096614013">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.NguoiDung" category="Object">
+				<xr:TypeId>6f383f97-8135-5dc8-bc62-b3544a97b941</xr:TypeId>
+				<xr:ValueId>e3dc4f5d-f99e-53b4-aaf8-c49d2cd069a2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.NguoiDung" category="Ref">
+				<xr:TypeId>1ed69fda-e501-532d-9f01-b831c5fb561f</xr:TypeId>
+				<xr:ValueId>da16921b-a4e4-52a2-8b1d-50fa833cd0a6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.NguoiDung" category="Selection">
+				<xr:TypeId>7ac9c631-30ce-5f0c-827f-131d9df43238</xr:TypeId>
+				<xr:ValueId>70e98d96-e936-5204-b6b0-a32c9862b9ae</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.NguoiDung" category="List">
+				<xr:TypeId>6af31696-abcb-55b9-bcd8-ba2319e7d469</xr:TypeId>
+				<xr:ValueId>dee8b207-4269-5cd3-94b8-6c850d6bb4d4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.NguoiDung" category="Manager">
+				<xr:TypeId>d09dbe8e-9a33-572a-b29d-33b0a9975d51</xr:TypeId>
+				<xr:ValueId>a8da827e-b6f7-50cb-87ed-94f55128c829</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>NguoiDung</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Người dùng</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Hierarchical>false</Hierarchical>
+			<Owners/>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>100</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+			<CheckUnique>false</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<DefaultPresentation>AsDescription</DefaultPresentation>
+			<DefaultObjectForm>Catalog.NguoiDung.Form.ItemForm</DefaultObjectForm>
+			<DefaultListForm>Catalog.NguoiDung.Form.ListForm</DefaultListForm>
+
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="47056499-91ad-57de-bfec-f14233b01531">
+				<Properties>
+					<Name>TaiKhoanId</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>ID tài khoản 1C</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>v8:UUID</v8:Type>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>Index</Indexing>
+				</Properties>
+			</Attribute>
+			<TabularSection uuid="eb752cc0-54c2-5480-a386-c50c2cbbb639">
+				<InternalInfo>
+					<xr:GeneratedType name="CatalogTabularSection.NguoiDung.VaiTro" category="TabularSection">
+						<xr:TypeId>ca500d28-4804-52af-b746-392efa487004</xr:TypeId>
+						<xr:ValueId>e4d75018-bd9b-5f15-aad4-95c515e984d9</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="CatalogTabularSectionRow.NguoiDung.VaiTro" category="TabularSectionRow">
+						<xr:TypeId>4d2262c4-903a-5cfc-9ba1-cacbea9c53da</xr:TypeId>
+						<xr:ValueId>6db4a7a2-0a97-522b-9d11-9deb0889883b</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<Name>VaiTro</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Vai trò</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+				</Properties>
+				<ChildObjects>
+			<Attribute uuid="5a76fea1-92e7-5084-9cc4-8652a9cadfac">
+				<Properties>
+					<Name>VaiTro</Name>
+					<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Vai trò</v8:content>
+				</v8:item>
+			</Synonym>
+					<Comment/>
+					<Type>
+				<v8:Type>cfg:EnumRef.VaiTro</v8:Type>
+			</Type>
+					<FillChecking>DontCheck</FillChecking>
+					<Indexing>DontIndex</Indexing>
+				</Properties>
+			</Attribute>
+				</ChildObjects>
+			</TabularSection>
+					<Form>ItemForm</Form>
+			<Form>ListForm</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

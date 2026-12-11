@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.18">
+	<Catalog uuid="754c9bb4-4313-5023-ac2c-c526812f4a53">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.NhomChiPhi" category="Object">
+				<xr:TypeId>cd351ac3-806d-5739-a864-56622a498daf</xr:TypeId>
+				<xr:ValueId>29028b52-bd59-5c48-a70f-798bfbe4363b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.NhomChiPhi" category="Ref">
+				<xr:TypeId>7a079cec-935b-52a6-81d5-d7bfaf7e5f4f</xr:TypeId>
+				<xr:ValueId>a0965d54-6c06-53f6-b183-8e77e06ef3cb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.NhomChiPhi" category="Selection">
+				<xr:TypeId>72e62251-e9f0-5423-87e7-561dc54b6cf3</xr:TypeId>
+				<xr:ValueId>0572c58c-5f34-5b52-8129-c3ff787583aa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.NhomChiPhi" category="List">
+				<xr:TypeId>c21e3577-d80a-50f8-b665-e3684e5ee283</xr:TypeId>
+				<xr:ValueId>2035db9f-25a2-5100-bf2f-aa54d7efd433</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.NhomChiPhi" category="Manager">
+				<xr:TypeId>968a86a3-537f-55e7-9515-ff0225750398</xr:TypeId>
+				<xr:ValueId>cd63cdce-3226-5f07-81ac-ef286d27f375</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>NhomChiPhi</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>vi</v8:lang>
+					<v8:content>Nhóm chi phí</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Hierarchical>false</Hierarchical>
+			<Owners/>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>100</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+			<CheckUnique>false</CheckUnique>
+			<Autonumbering>true</Autonumbering>
+			<DefaultPresentation>AsDescription</DefaultPresentation>
+
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
